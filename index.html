@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KLA Planet Interactive</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="start-screen">
+        <div class="glass-card">
+            <h1>探索 KLA 星球</h1>
+            <p style="color: rgba(255,255,255,0.6); margin-bottom: 20px; font-weight: 300;">AI 手势交互系统</p>
+            <button id="start-btn">Let's Go</button>
+        </div>
+    </div>
+
+    <div id="loading" style="display: none;">正在唤醒 AI 视觉系统...</div>
+    <div id="container"></div>
+    <div id="instructions">
+    <div class="instruction-item">
+        <span class="icon">☝️</span>
+        <p><b>拨动</b> - 旋转星球</p>
+    </div>
+    <div class="instruction-item">
+        <span class="icon">🖐️/✊</span>
+        <p><b>张合</b> - 放大 / 缩小</p>
+    </div>
+</div>
+    <video class="input_video" style="display:none" playsinline></video>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
